@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banniere-mobile.svg">
-  <img src="assets/banniere.svg" width="100%" alt="Andson Rajaona, développeur full-stack senior et lead technique. Un clavier de piano : les touches blanches portent les outils front-end, les touches noires les outils back-end.">
+  <img src="assets/banniere.svg" width="100%" alt="Andson Rajaona, développeur full-stack senior et lead technique. Plus de 6 ans d’expérience : SaaS, CRM et applications web. Un clavier de piano : les touches blanches portent les outils front-end, les touches noires les outils back-end.">
 </picture>
 </p>
 
@@ -25,16 +25,19 @@
 -->
 
 <p align="center">
-  <img src="assets/badges/experience.svg" alt="Expérience : 6 ans et plus">
+  <img src="assets/badges/teletravail.svg" alt="En télétravail depuis 2020">
   <img src="assets/badges/technologies.svg" alt="Technologies : plus de 20">
   <img src="assets/badges/contributions.svg" alt="Plus de 1 600 contributions GitHub en un an">
 </p>
 
-<p align="center"><sub><a href="#01--à-propos">À propos</a> &nbsp;·&nbsp; <a href="#02--technologies">Technologies</a> &nbsp;·&nbsp; <a href="#03--me-contacter">Me contacter</a></sub></p>
+<p align="center"><sub><a href="#a-propos">À propos</a> &nbsp;·&nbsp; <a href="#technologies">Technologies</a> &nbsp;·&nbsp; <a href="#contact">Me contacter</a></sub></p>
 
----
-
-## 01 — À propos
+<h3 id="a-propos">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/titres/a-propos-mobile.svg">
+  <img src="assets/titres/a-propos.svg" width="100%" alt="À propos">
+</picture>
+</h3>
 
 Développeur full-stack senior et lead technique, j’interviens sur toute la chaîne : maquette, interface, API, base de données et tests. Depuis 2020, je travaille à distance depuis Antananarivo, pour des clients à Madagascar et à l’étranger.
 
@@ -51,9 +54,12 @@ const andson = {
 };
 ```
 
----
-
-## 02 — Technologies
+<h3 id="technologies">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/titres/technologies-mobile.svg">
+  <img src="assets/titres/technologies.svg" width="100%" alt="Technologies">
+</picture>
+</h3>
 
 <p align="center">
   <picture>
@@ -72,9 +78,12 @@ const andson = {
 | **Qualité** | Jest · tests unitaires · tests de bout en bout |
 | **Conception et méthode** | Figma · UX/UI · Scrum · Kanban |
 
----
-
-## 03 — Me contacter
+<h3 id="contact">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/titres/contact-mobile.svg">
+  <img src="assets/titres/contact.svg" width="100%" alt="Me contacter">
+</picture>
+</h3>
 
 <p align="center">
   Une application à créer, à refondre ou à remettre d’aplomb ?<br>
