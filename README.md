@@ -15,7 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="E-mail : écrivez-moi"></a>
+  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="WhatsApp : écrivez-moi"></a>
+  <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="Envoyer un e-mail à andsonandriamitovy@gmail.com"></a>
 </p>
 
 <!-- Boutons prêts à l'emploi : remplacez l'adresse, puis déplacez la ligne dans le bloc ci-dessus.
@@ -93,7 +94,8 @@ const andson = {
 </p>
 
 <p align="center">
-  <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="E-mail : andsonandriamitovy@gmail.com"></a>
+  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="WhatsApp : écrivez-moi"></a>
+  <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="Envoyer un e-mail à andsonandriamitovy@gmail.com"></a>
 </p>
 
 <p align="center"><em>Front et back, à deux mains.</em><br><sub>© 2026 Andson Rajaona</sub></p>
