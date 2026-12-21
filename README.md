@@ -6,28 +6,24 @@
 </p>
 
 <p align="center">
-  <img src="assets/saisie.svg" alt="Développeur full-stack senior, lead technique. React, Next.js, Vue.js, Angular, React Native, Android Studio, Laravel, Symfony, Node.js, Django, assistants IA, LLM et RAG.">
-</p>
-
-<p align="center">
   Je crée des applications web et mobiles de bout en bout : interface, API, base de données et tests.<br>
   J’y intègre aussi l’IA, avec des <strong>assistants LLM</strong> et des <strong>systèmes RAG</strong> reliés à une base de connaissances.
 </p>
 
 <p align="center">
-  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="WhatsApp : écrivez-moi"></a>
+  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="Écrire sur WhatsApp"></a>
   <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="Envoyer un e-mail à andsonandriamitovy@gmail.com"></a>
 </p>
 
 <!-- Boutons prêts à l'emploi : remplacez l'adresse, puis déplacez la ligne dans le bloc ci-dessus.
-  <a href="VOTRE_LIEN_LINKEDIN"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="VOTRE_PORTFOLIO"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="VOTRE_LIEN_LINKEDIN"><img src="assets/badges/linkedin.svg" alt="Profil LinkedIn"></a>
+  <a href="VOTRE_PORTFOLIO"><img src="assets/badges/portfolio.svg" alt="Voir le portfolio"></a>
   <a href="VOTRE_CV_PDF"><img src="assets/badges/cv.svg" alt="CV en PDF"></a>
 -->
 
 <p align="center">
   <img src="assets/badges/teletravail.svg" alt="En télétravail depuis 2020">
-  <img src="assets/badges/technologies.svg" alt="Technologies : plus de 20">
+  <img src="assets/badges/technologies.svg" alt="Plus de 20 technologies">
   <img src="assets/badges/contributions.svg" alt="Plus de 1 600 contributions GitHub en un an">
 </p>
 
@@ -42,19 +38,12 @@
 
 Développeur full-stack senior et lead technique, j’interviens sur toute la chaîne, sur le web comme sur mobile : maquette, interface, API, base de données et tests. Depuis 2020, je travaille à distance depuis Antananarivo, pour des clients à Madagascar et à l’étranger.
 
-```js
-const andson = {
-  nom: "Andson Rajaona",
-  role: "Développeur full-stack senior, lead technique",
-  base: "Antananarivo, Madagascar (UTC+3), en télétravail",
-  stacks: ["Next.js + Laravel", "React + Symfony", "React + Node.js"],
-  mobile: ["React Native", "Android Studio"],
-  ia: ["assistants LLM", "RAG avec Supabase", "Python"],
-  qualite: ["tests unitaires", "tests de bout en bout", "Jest"],
-  methode: ["Scrum", "Kanban"],
-  devise: "Front et back, à deux mains.",
-};
-```
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/fiche-mobile.svg">
+  <img src="assets/fiche.svg" width="100%" alt="Base : Antananarivo, Madagascar (UTC+3), en télétravail. Stacks : Next.js + Laravel, React + Symfony, React + Node.js. Mobile : React Native, Android Studio. IA : assistants LLM, RAG avec Supabase, Python. Qualité : tests unitaires, tests de bout en bout, Jest. Méthode : Scrum, Kanban.">
+</picture>
+</p>
 
 <h3 id="technologies">
 <picture>
@@ -63,12 +52,15 @@ const andson = {
 </picture>
 </h3>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/technologies-clair.svg">
-    <img src="assets/technologies-sombre.svg" alt="JavaScript, TypeScript, PHP, Python, HTML, CSS, React, Next.js, Vue.js, Angular, Redux, Tailwind CSS, Bootstrap, MUI, Figma, Laravel, Symfony, Node.js, Express, Django, Supabase, MongoDB, MySQL, Prisma, Jest, Docker, Vite, Git, Android Studio, Vercel">
-  </picture>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/technologies-mobile.svg">
+  <img src="assets/technologies.svg" width="100%" alt="Les technologies que j’utilise, classées par domaine. La liste complète figure en texte juste en dessous.">
+</picture>
 </p>
+
+<details>
+<summary>Afficher la liste en texte</summary>
 
 | Domaine | Ce que j’utilise |
 |:---|:---|
@@ -80,6 +72,9 @@ const andson = {
 | **IA** | LLM · RAG · automatisation en Python |
 | **Qualité** | Jest · tests unitaires · tests de bout en bout |
 | **Conception et méthode** | Figma · UX/UI · Scrum · Kanban |
+| **Outils** | Git · Docker · Vite · Vercel |
+
+</details>
 
 <h3 id="contact">
 <picture>
@@ -94,7 +89,7 @@ const andson = {
 </p>
 
 <p align="center">
-  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="WhatsApp : écrivez-moi"></a>
+  <a href="https://wa.me/261341852233"><img src="assets/badges/whatsapp.svg" alt="Écrire sur WhatsApp"></a>
   <a href="mailto:andsonandriamitovy@gmail.com"><img src="assets/badges/email.svg" alt="Envoyer un e-mail à andsonandriamitovy@gmail.com"></a>
 </p>
 
