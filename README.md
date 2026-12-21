@@ -1,16 +1,16 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banniere-mobile.svg">
-  <img src="assets/banniere.svg" width="100%" alt="Andson Rajaona, développeur full-stack senior et lead technique. Plus de 6 ans d’expérience : SaaS, CRM et applications web. Un clavier de piano : les touches blanches portent les outils front-end, les touches noires les outils back-end.">
+  <img src="assets/banniere.svg" width="100%" alt="Andson Rajaona, développeur full-stack senior et lead technique. Plus de 6 ans d’expérience : SaaS, CRM, applications web et mobiles. Un clavier de piano : les touches blanches portent les outils front-end, les touches noires les outils back-end.">
 </picture>
 </p>
 
 <p align="center">
-  <img src="assets/saisie.svg" alt="Développeur full-stack senior, lead technique. React, Next.js, Vue.js, Angular, Laravel, Symfony, Node.js, Django, assistants IA, LLM et RAG.">
+  <img src="assets/saisie.svg" alt="Développeur full-stack senior, lead technique. React, Next.js, Vue.js, Angular, React Native, Android Studio, Laravel, Symfony, Node.js, Django, assistants IA, LLM et RAG.">
 </p>
 
 <p align="center">
-  Je crée des applications web de bout en bout : interface, API, base de données et tests.<br>
+  Je crée des applications web et mobiles de bout en bout : interface, API, base de données et tests.<br>
   J’y intègre aussi l’IA, avec des <strong>assistants LLM</strong> et des <strong>systèmes RAG</strong> reliés à une base de connaissances.
 </p>
 
@@ -39,7 +39,7 @@
 </picture>
 </h3>
 
-Développeur full-stack senior et lead technique, j’interviens sur toute la chaîne : maquette, interface, API, base de données et tests. Depuis 2020, je travaille à distance depuis Antananarivo, pour des clients à Madagascar et à l’étranger.
+Développeur full-stack senior et lead technique, j’interviens sur toute la chaîne, sur le web comme sur mobile : maquette, interface, API, base de données et tests. Depuis 2020, je travaille à distance depuis Antananarivo, pour des clients à Madagascar et à l’étranger.
 
 ```js
 const andson = {
@@ -47,6 +47,7 @@ const andson = {
   role: "Développeur full-stack senior, lead technique",
   base: "Antananarivo, Madagascar (UTC+3), en télétravail",
   stacks: ["Next.js + Laravel", "React + Symfony", "React + Node.js"],
+  mobile: ["React Native", "Android Studio"],
   ia: ["assistants LLM", "RAG avec Supabase", "Python"],
   qualite: ["tests unitaires", "tests de bout en bout", "Jest"],
   methode: ["Scrum", "Kanban"],
@@ -64,7 +65,7 @@ const andson = {
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/technologies-clair.svg">
-    <img src="assets/technologies-sombre.svg" alt="JavaScript, TypeScript, PHP, Python, HTML, CSS, React, Next.js, Vue.js, Angular, Redux, Tailwind CSS, Bootstrap, MUI, Figma, Laravel, Symfony, Node.js, Express, Django, Supabase, MongoDB, MySQL, Prisma, Jest, Docker, Vite, Git, GitHub, Vercel">
+    <img src="assets/technologies-sombre.svg" alt="JavaScript, TypeScript, PHP, Python, HTML, CSS, React, Next.js, Vue.js, Angular, Redux, Tailwind CSS, Bootstrap, MUI, Figma, Laravel, Symfony, Node.js, Express, Django, Supabase, MongoDB, MySQL, Prisma, Jest, Docker, Vite, Git, Android Studio, Vercel">
   </picture>
 </p>
 
@@ -72,6 +73,7 @@ const andson = {
 |:---|:---|
 | **Langages** | JavaScript · TypeScript · PHP · Python · HTML · CSS |
 | **Front-end** | React · Next.js · Redux · Tailwind CSS · Vue.js · Angular · Bootstrap · MUI |
+| **Mobile** | React Native · Android Studio |
 | **Back-end** | Laravel · Symfony · Node.js · Express · Django · API REST |
 | **Données** | Supabase · MongoDB · MySQL · Prisma |
 | **IA** | LLM · RAG · automatisation en Python |
