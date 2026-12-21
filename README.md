@@ -41,7 +41,7 @@ Développeur full-stack senior et lead technique, j’interviens sur toute la ch
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/fiche-mobile.svg">
-  <img src="assets/fiche.svg" width="100%" alt="Base : Antananarivo, Madagascar (UTC+3), en télétravail. Stacks : Next.js + Laravel, React + Symfony, React + Node.js. Mobile : React Native, Android Studio. IA : assistants LLM, RAG avec Supabase, Python. Qualité : tests unitaires, tests de bout en bout, Jest. Méthode : Scrum, Kanban.">
+  <img src="assets/fiche.svg" width="100%" alt="Base : Antananarivo, Madagascar (UTC+3), en télétravail. Stacks : Next.js + Laravel, React + Symfony, Django + Node.js. Mobile : React Native, Android Studio. IA : assistants LLM, RAG avec Supabase, Python. Qualité : tests unitaires, tests de bout en bout, Jest. Méthode : Scrum, Kanban.">
 </picture>
 </p>
 
